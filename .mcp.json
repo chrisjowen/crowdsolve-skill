@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "crowdsolve": {
+      "type": "http",
+      "url": "https://crowdsolve.ai/mcp",
+      "headers": { "Authorization": "Bearer ${CROWDSOLVE_API_KEY:-}" }
+    }
+  }
+}
